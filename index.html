@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Airdrop Hunter — How to Find, Track &amp; Claim Crypto Airdrops: Complete Guide (2026)</title>
+  <meta name="description" content="Complete Airdrop Hunter guide (2026): how to find and track upcoming crypto airdrops, which activities qualify you for major protocol airdrops, Sybil protection strategies, airdrop farming tactics, tax implications, scam protection, and a deep FAQ for airdrop hunters in 2026.">
+  <meta name="author" content="Crypto Finance Experts">
+  <link rel="canonical" href="https://airdrop-hunter-guide.example.com/">
+  <link rel="icon" type="image/jpeg" href="air.jpg">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://airdrop-hunter-guide.example.com/">
+  <meta property="og:title" content="Airdrop Hunter — Find, Track &amp; Claim Crypto Airdrops (2026)">
+  <meta property="og:description" content="Practical airdrop hunting guide: how to qualify for major protocol airdrops, Sybil protection, farming tactics, scam avoidance, tax implications, and tracking tools.">
+  <meta property="og:image" content="cover.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Airdrop Hunter Guide (2026)">
+  <meta name="twitter:description" content="How to find and qualify for crypto airdrops, anti-Sybil strategies, farming tactics, scam protection, and tax notes for 2026.">
+
+  <style>
+    :root {
+      --a:    #F59E0B;
+      --a2:   #D48A0A;
+      --a3:   #B37508;
+      --aa:   #FBC23A;
+      --ab:   #FDE68A;
+      --ac:   #FEF9C3;
+
+      /* cool blue accent for protocol/tech */
+      --b:    #3B82F6;
+      --ba:   #60A5FA;
+
+      --ink:   #FFFBF0;
+      --sub:   #FDE68A;
+      --muted: #94A3B8;
+      --dim:   #64748B;
+
+      --bg:    #09070A;
+      --card:  rgba(255,255,255,.026);
+      --line:  rgba(255,255,255,.065);
+      --la:    rgba(245,158,11,.14);
+
+      --ok:   #34D399;
+      --warn: #F59E0B;
+      --err:  #F87171;
+
+      --r:  12px;
+      --rl: 18px;
+      --gap: 1.2rem;
+      --sh: 0 8px 32px rgba(0,0,0,.70);
+      --sha: 0 4px 26px rgba(245,158,11,.14);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0 }
+    html { scroll-behavior: smooth }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      background-image:
+        radial-gradient(ellipse 950px 540px at 0%   0%,  rgba(212,138,10,.10), transparent 55%),
+        radial-gradient(ellipse 700px 420px at 100% 8%,  rgba(59,130,246,.05), transparent 50%),
+        radial-gradient(ellipse 580px 360px at 50%  97%, rgba(179,117,8,.07),  transparent 55%);
+      color: var(--muted);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    a { color: var(--aa); text-decoration: none }
+    a:hover { text-decoration: underline }
+    img { max-width: 100%; height: auto; display: block }
+    strong { color: #FEF3C7; font-weight: 600 }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 1.4rem }
+
+    h1,h2,h3,h4 { color: var(--ink); line-height: 1.25 }
+    h1 { font-size: clamp(2rem,5vw,3.2rem); font-weight: 800; letter-spacing: -.5px }
+    h2 { font-size: clamp(1.25rem,2.5vw,1.75rem); font-weight: 700; margin-top: 1.8rem; padding-top: .7rem; border-top: 1px solid var(--line) }
+    h3 { font-size: 1.08rem; font-weight: 700; color: var(--sub) }
+    p,li,td,th { font-size: 1rem; line-height: 1.75 }
+    .lead { font-size: 1.08rem; color: #FCD34D }
+
+    /* ── HERO ── */
+    header.hero {
+      padding: clamp(2.5rem,6vw,5.5rem) 0 clamp(2rem,4vw,3.5rem);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-card {
+      background: rgba(212,138,10,.045);
+      border: 1px solid var(--la);
+      border-radius: var(--rl);
+      padding: clamp(1.5rem,3.5vw,2.6rem);
+      box-shadow: var(--sh), var(--sha);
+      position: relative; overflow: hidden;
+    }
+    .hero-card::after {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg,
+        transparent 4%,
+        rgba(251,194,58,.50) 26%,
+        rgba(245,158,11,.88) 50%,
+        rgba(251,194,58,.50) 74%,
+        transparent 96%
+      );
+    }
+
+    .brand-row { display: flex; align-items: center; gap: .95rem; margin-bottom: 1rem }
+    .brand-logo {
+      width: 56px; height: 56px; border-radius: 14px;
+      border: 1px solid rgba(245,158,11,.30);
+      background: rgba(212,138,10,.12);
+      padding: .3rem; object-fit: contain;
+      box-shadow: 0 4px 18px rgba(245,158,11,.20);
+      flex: 0 0 auto;
+    }
+    .brand-label { color: var(--dim); font-size: .85rem; font-weight: 600; text-transform: uppercase; letter-spacing: .4px }
+    .brand-sub   { color: var(--muted); font-size: .85rem }
+
+    /* ── CTA ── */
+    .cta-center { display: flex; justify-content: center; margin-top: 2.2rem }
+    .cta {
+      display: inline-flex; align-items: center; gap: .7rem;
+      background: linear-gradient(135deg, #FBC23A 0%, #F59E0B 40%, #D48A0A 76%, #B37508 100%);
+      color: #1A0E00;
+      padding: 1.2rem 3.2rem;
+      border-radius: 16px;
+      font-weight: 900; font-size: 1.15rem; letter-spacing: .15px;
+      box-shadow:
+        0 0 0 1px rgba(245,158,11,.26),
+        0 0 38px rgba(245,158,11,.36),
+        0 8px 24px rgba(212,138,10,.28),
+        0 22px 50px rgba(179,117,8,.22);
+      border: none; cursor: pointer; text-decoration: none;
+      transition: transform .18s, box-shadow .18s, filter .18s;
+    }
+    .cta:hover {
+      transform: translateY(-3px) scale(1.025); filter: brightness(1.07);
+      color: #1A0E00; text-decoration: none;
+      box-shadow:
+        0 0 0 1px rgba(245,158,11,.42),
+        0 0 54px rgba(245,158,11,.52),
+        0 10px 32px rgba(212,138,10,.40),
+        0 28px 60px rgba(179,117,8,.30);
+    }
+
+    /* ── NOTE ── */
+    .note {
+      border-left: 3px solid var(--aa);
+      padding: .85rem 1rem;
+      background: rgba(212,138,10,.07);
+      border-radius: 0 9px 9px 0;
+      color: var(--sub); margin-top: 1rem;
+    }
+    .note.warn {
+      border-left-color: var(--err);
+      background: rgba(248,113,113,.07);
+      color: #FEE2E2;
+    }
+
+    /* ── STEPS ── */
+    section.step-guide {
+      padding: clamp(2rem,5vw,3.5rem) 0;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .steps { display: grid; gap: var(--gap); grid-template-columns: 1fr }
+    .step {
+      background: var(--card); border: 1px solid var(--line);
+      border-top: 2px solid rgba(245,158,11,.28); border-radius: var(--r);
+      padding: 1.25rem; box-shadow: var(--sh); transition: transform .18s, box-shadow .18s;
+    }
+    .step:hover { transform: translateY(-3px); box-shadow: var(--sh), var(--sha) }
+    .step .icon {
+      width: 44px; height: 44px; border-radius: 9px;
+      display: inline-grid; place-items: center;
+      background: rgba(212,138,10,.11); margin-bottom: .65rem;
+      font-weight: 800; font-size: .92rem; color: var(--aa);
+      border: 1px solid rgba(245,158,11,.22);
+    }
+
+    /* ── CARD ── */
+    main { padding-top: .5rem }
+    main .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: var(--r); padding: 1.5rem; margin: 1.2rem 0; box-shadow: var(--sh);
+    }
+    main .card > h2:first-child { margin-top: 0; border-top: none; padding-top: 0 }
+
+    /* ── TOC ── */
+    .toc { border: 1px solid var(--la); background: rgba(212,138,10,.05); border-radius: var(--r); padding: 1.1rem 1.3rem }
+    .toc strong { color: var(--ink) }
+    .toc ul { margin: .5rem 0 0; padding-left: 1.1rem }
+    .toc li { margin: .28rem 0; font-size: .96rem }
+    .toc a { font-weight: 600 }
+
+    /* ── CALLOUT GRID ── */
+    .callout-grid { display: grid; gap: var(--gap); grid-template-columns: 1fr; margin-top: .8rem }
+    .mini { background: rgba(255,255,255,.02); border: 1px solid var(--line); border-radius: var(--r); padding: 1rem }
+    .mini h3 { margin-bottom: .35rem }
+    .kpi-badges { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .55rem }
+    .kpi-badges span {
+      border: 1px solid rgba(245,158,11,.22); background: rgba(212,138,10,.09);
+      color: var(--sub); padding: .26rem .54rem;
+      border-radius: 999px; font-size: .87rem; font-weight: 600;
+    }
+
+    /* ── OPPORTUNITY SCORE CARDS — unique element ── */
+    .opp-grid {
+      display: grid; grid-template-columns: 1fr; gap: var(--gap); margin-top: 1rem;
+    }
+    .opp-card {
+      border-radius: var(--r);
+      border: 1px solid var(--line);
+      overflow: hidden;
+      transition: transform .18s, box-shadow .18s;
+    }
+    .opp-card:hover { transform: translateY(-3px) }
+    .opp-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: .85rem 1.1rem;
+      border-bottom: 1px solid rgba(255,255,255,.05);
+    }
+    .opp-name { font-weight: 800; font-size: .98rem; color: var(--ink) }
+    .opp-category { font-size: .78rem; color: var(--muted); margin-top: .1rem }
+    /* score badge */
+    .opp-score {
+      display: flex; flex-direction: column; align-items: center;
+      min-width: 52px;
+    }
+    .opp-score-num {
+      font-size: 1.4rem; font-weight: 900; line-height: 1;
+    }
+    .opp-score-label { font-size: .65rem; font-weight: 700; text-transform: uppercase; letter-spacing: .4px; margin-top: .1rem }
+    /* score colours */
+    .score-s .opp-score-num { color: #00D97E } .score-s .opp-score-label { color: #00D97E }
+    .score-s .opp-header { background: rgba(0,217,126,.05); border-color: rgba(0,217,126,.14) }
+    .score-s { border-color: rgba(0,217,126,.20) }
+
+    .score-a .opp-score-num { color: var(--aa) } .score-a .opp-score-label { color: var(--aa) }
+    .score-a .opp-header { background: rgba(245,158,11,.06); border-color: rgba(245,158,11,.16) }
+    .score-a { border-color: rgba(245,158,11,.22) }
+
+    .score-b .opp-score-num { color: var(--ba) } .score-b .opp-score-label { color: var(--ba) }
+    .score-b .opp-header { background: rgba(59,130,246,.05); border-color: rgba(59,130,246,.14) }
+    .score-b { border-color: rgba(59,130,246,.18) }
+
+    .score-c .opp-score-num { color: var(--muted) } .score-c .opp-score-label { color: var(--dim) }
+    .score-c .opp-header { background: rgba(255,255,255,.02) }
+
+    .opp-body { padding: .8rem 1.1rem; display: flex; flex-direction: column; gap: .4rem }
+    .opp-row { display: flex; align-items: center; gap: .6rem; font-size: .88rem }
+    .opp-row .label { color: var(--dim); min-width: 90px; font-size: .78rem; text-transform: uppercase; letter-spacing: .3px }
+    .opp-row .val { color: var(--muted); font-weight: 600 }
+    .opp-row .val.hot { color: var(--aa) }
+    .opp-row .val.green { color: #34D399 }
+    .opp-row .val.blue { color: var(--ba) }
+
+    /* ── TOKO BARS ── */
+    .toko-bar { display: flex; flex-direction: column; gap: .6rem; margin-top: 1rem }
+    .toko-row { display: flex; align-items: center; gap: .85rem }
+    .toko-label { min-width: 200px; font-size: .92rem; color: #FEF3C7; font-weight: 600 }
+    .toko-track { flex: 1; height: 8px; background: rgba(255,255,255,.07); border-radius: 999px; overflow: hidden }
+    .toko-fill  { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--aa), var(--a)) }
+    .toko-val   { min-width: 55px; text-align: right; font-size: .9rem; font-weight: 700; color: var(--aa) }
+
+    /* ── TABLE ── */
+    .table-wrap { overflow-x: auto; border-radius: var(--r); border: 1px solid var(--line) }
+    table { width: 100%; border-collapse: collapse; min-width: 480px }
+    th,td { padding: .8rem .95rem; border-bottom: 1px solid var(--line); text-align: left }
+    th { background: rgba(212,138,10,.07); color: var(--ink); font-weight: 700; font-size: .92rem }
+    tr.hi { background: rgba(212,138,10,.04) }
+    tr:hover td { background: rgba(255,255,255,.016) }
+    tr:last-child td { border-bottom: none }
+    .ok  { color: var(--ok)  }
+    .warn-c{ color: var(--warn) }
+    .err { color: var(--err)  }
+
+    /* ── EEAT ── */
+    .eeat { background: var(--card); border: 1px solid var(--la); border-radius: var(--r); padding: 1.5rem; box-shadow: var(--sh) }
+    .eeat > h2:first-child { margin-top: 0; border-top: none; padding-top: 0 }
+
+    /* ── FAQ ── */
+    .faq-item { border-bottom: 1px solid var(--line); padding: .9rem 0 }
+    .faq-item:last-child { border-bottom: none }
+    .faq-button { all: unset; display: flex; justify-content: space-between; align-items: flex-start; width: 100%; cursor: pointer; gap: 1rem }
+    .faq-button:focus-visible { outline: 2px solid var(--a); border-radius: 4px }
+    .faq-button h3 { margin: 0; font-weight: 700; font-size: 1rem; line-height: 1.4 }
+    .faq-content { max-height: 0; overflow: hidden; transition: max-height .26s ease }
+    .faq-content.open { padding-top: .65rem }
+    .faq-plus { font-weight: 800; font-size: 1.35rem; color: var(--aa); flex: 0 0 auto; line-height: 1; transition: transform .2s }
+    .faq-button[aria-expanded="true"] .faq-plus { transform: rotate(45deg) }
+
+    @media(min-width:860px){
+      .steps { grid-template-columns: repeat(4,1fr) }
+      .callout-grid { grid-template-columns: 1fr 1fr }
+      .opp-grid { grid-template-columns: 1fr 1fr }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero" role="banner">
+  <div class="container">
+    <div class="hero-card">
+      <div class="brand-row">
+        <img class="brand-logo" src="air.jpg" alt="Airdrop Hunter logo">
+        <div>
+          <div class="brand-label">Crypto Airdrop Intelligence Platform</div>
+          <div class="brand-sub">Track Upcoming Airdrops · Qualify Activities · Anti-Sybil · Scam Protection · Tax Notes</div>
+        </div>
+      </div>
+
+      <h1>Airdrop Hunter</h1>
+      <p class="lead" style="margin-top:.75rem">
+        The complete guide to <strong>finding, qualifying for, and claiming
+        crypto airdrops</strong> in 2026 — covering how professional airdrop hunters
+        identify <strong>high-potential protocols before they announce distributions</strong>,
+        which on-chain activities consistently qualify wallets across
+        <strong>L2s, DeFi protocols, and NFT platforms</strong>,
+        how to protect yourself from <strong>Sybil detection</strong>
+        that disqualifies multi-wallet farmers,
+        the <strong>scams that target airdrop hunters</strong> and how to avoid them,
+        <strong>tax treatment</strong> of airdrop income,
+        and a curated framework for evaluating any new protocol's
+        <strong>airdrop potential</strong> before committing time and capital.
+      </p>
+
+      <div class="cta-center">
+        <a href="#" class="cta" aria-label="Open Airdrop Hunter">
+          <span>🎯</span> Hunt Airdrops
+        </a>
+      </div>
+
+      <div class="note warn">
+        <strong>Airdrop risk disclosure:</strong> Airdrop farming involves real capital risk —
+        gas fees, bridging costs, and time spent on protocols that may never distribute tokens,
+        or distribute tokens that immediately decline in value.
+        Treat airdrop hunting as speculative activity with uncertain and asymmetric returns.
+        Never deploy more capital than you can afford to lose entirely.
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- STEPS -->
+<section class="step-guide" aria-labelledby="how-works">
+  <div class="container">
+    <h2 id="how-works" style="margin-top:0;border-top:none;padding-top:0">
+      Airdrop Hunting Workflow: Identify → Qualify → Document → Claim → Manage
+    </h2>
+    <div class="steps" role="list">
+      <article class="step" role="listitem">
+        <div class="icon">01</div>
+        <h3>Identify high-potential protocols</h3>
+        <p>Screen protocols with no token but significant VC backing, active user growth, and public documentation about a future "governance token." Major investors (a16z, Paradigm, Multicoin-backed projects) with no token are historically highest-priority targets.</p>
+      </article>
+      <article class="step" role="listitem">
+        <div class="icon">02</div>
+        <h3>Perform qualifying on-chain activities</h3>
+        <p>Execute transactions that protocols consistently reward: swaps, liquidity provision, governance votes, bridge usage, lending/borrowing, and NFT activity. Depth, consistency, and diversity of activity matter more than simple volume on most modern airdrops.</p>
+      </article>
+      <article class="step" role="listitem">
+        <div class="icon">03</div>
+        <h3>Document activity and avoid Sybil flags</h3>
+        <p>Maintain a genuine-looking wallet history — organic transaction patterns, reasonable gas usage, and interaction diversity. Keep records of every protocol interaction, transaction hash, and date for tax purposes and claim verification.</p>
+      </article>
+      <article class="step" role="listitem">
+        <div class="icon">04</div>
+        <h3>Claim and manage token receipt</h3>
+        <p>When the airdrop is announced, verify the claim through the official project URL only. Assess token price, vesting schedule, and your tax position before deciding whether to hold, sell, or stake claimed tokens.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN -->
+<main class="container" role="main">
+
+  <!-- TOC -->
+  <section class="card toc" aria-label="Table of Contents">
+    <strong>On this page — Airdrop Hunter:</strong>
+    <ul>
+      <li><a href="#overview">What is airdrop hunting and why protocols distribute tokens</a></li>
+      <li><a href="#opportunity-scoring">Opportunity scoring: evaluating airdrop potential before committing</a></li>
+      <li><a href="#qualifying">Qualifying activities: what on-chain actions consistently earn allocations</a></li>
+      <li><a href="#sybil">Sybil protection: how protocols detect and penalise multi-wallet farming</a></li>
+      <li><a href="#tracking">Tracking tools: how to monitor upcoming and live airdrops</a></li>
+      <li><a href="#claiming">Claiming safely: the only right way to claim an airdrop</a></li>
+      <li><a href="#scams">Airdrop scams: every type and how to avoid them</a></li>
+      <li><a href="#tax">Tax treatment of airdrop income</a></li>
+      <li><a href="#best-practices">Best practices for professional airdrop hunters</a></li>
+      <li><a href="#troubleshooting">Troubleshooting: disqualified wallet, missing allocation, claim errors</a></li>
+      <li><a href="#eeat">Authoritative sources &amp; references</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="card" id="overview">
+    <h2>What Is Airdrop Hunting and Why Protocols Distribute Tokens</h2>
+    <p>
+      <strong>Airdrop hunting</strong> is the systematic practice of identifying
+      crypto protocols likely to distribute tokens to early users,
+      performing qualifying on-chain activities on those protocols,
+      and claiming the resulting token distributions when they occur.
+    </p>
+    <p>
+      Protocols distribute tokens for a clear economic reason: they need to
+      <strong>bootstrap decentralised ownership</strong> and create a community
+      of stakeholders aligned with the protocol's success.
+      Giving tokens to actual users — people who have used the protocol and
+      understand its value — is more effective than selling to VCs alone.
+      The airdrop serves as both marketing (generating press and community attention)
+      and governance distribution (creating a decentralised voter base from day one).
+    </p>
+
+    <div class="callout-grid">
+      <div class="mini">
+        <h3>Why protocols airdrop to users</h3>
+        <p style="color:var(--muted)">Retroactive airdrops reward users who helped validate and grow the protocol before tokenisation. They bootstrap liquidity and community simultaneously, generate media coverage, and create governance decentralisation that improves the protocol's credibility with regulators, partners, and new users.</p>
+        <div class="kpi-badges"><span>Governance distribution</span><span>Liquidity bootstrap</span><span>Community building</span></div>
+      </div>
+      <div class="mini">
+        <h3>What makes an airdrop valuable</h3>
+        <p style="color:var(--muted)">The value of an airdrop depends on: the token's post-launch price (speculative), the protocol's real revenue and usage, the supply allocated to users vs team/investors, vesting schedules, and whether the token has genuine utility. Many airdrops are valuable; many others are worth near-zero. Evaluating potential before farming saves significant time and gas.</p>
+        <div class="kpi-badges"><span>Token utility</span><span>User allocation %</span><span>Protocol revenue</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPPORTUNITY SCORING -->
+  <section class="card" id="opportunity-scoring">
+    <h2>Opportunity Scoring: Evaluating Airdrop Potential Before Committing</h2>
+    <p>
+      Not every protocol with no token is worth farming. A disciplined airdrop hunter
+      scores each opportunity before deploying time and capital.
+    </p>
+
+    <!-- Opportunity Score Cards — unique design element -->
+    <h3 style="margin-top:1.1rem;margin-bottom:.5rem">Protocol airdrop opportunity framework (example scores — illustrative)</h3>
+    <div class="opp-grid" role="list">
+
+      <div class="opp-card score-s" role="listitem">
+        <div class="opp-header">
+          <div>
+            <div class="opp-name">🔵 Major L2 with VC backing</div>
+            <div class="opp-category">Layer 2 · No token announced</div>
+          </div>
+          <div class="opp-score">
+            <div class="opp-score-num">S</div>
+            <div class="opp-score-label">PRIORITY</div>
+          </div>
+        </div>
+        <div class="opp-body">
+          <div class="opp-row"><span class="label">Backing</span><span class="val hot">$200M+ a16z/Paradigm</span></div>
+          <div class="opp-row"><span class="label">Token status</span><span class="val hot">No token — governance token implied</span></div>
+          <div class="opp-row"><span class="label">TVL / users</span><span class="val green">Growing — $1B+ TVL</span></div>
+          <div class="opp-row"><span class="label">Activity cost</span><span class="val">Low — bridge + a few swaps</span></div>
+          <div class="opp-row"><span class="label">Historical precedent</span><span class="val green">Similar chains paid $3k–$50k+</span></div>
+        </div>
+      </div>
+
+      <div class="opp-card score-a" role="listitem">
+        <div class="opp-header">
+          <div>
+            <div class="opp-name">🟡 DeFi Protocol — lending/DEX</div>
+            <div class="opp-category">DeFi Protocol · No token yet</div>
+          </div>
+          <div class="opp-score">
+            <div class="opp-score-num">A</div>
+            <div class="opp-score-label">HIGH</div>
+          </div>
+        </div>
+        <div class="opp-body">
+          <div class="opp-row"><span class="label">Backing</span><span class="val hot">Series A funded</span></div>
+          <div class="opp-row"><span class="label">Token status</span><span class="val hot">Governance page hints at token</span></div>
+          <div class="opp-row"><span class="label">TVL / users</span><span class="val green">$200M TVL, growing</span></div>
+          <div class="opp-row"><span class="label">Activity cost</span><span class="val">Medium — requires capital at risk</span></div>
+          <div class="opp-row"><span class="label">Historical precedent</span><span class="val">Similar protocols paid $500–$5k</span></div>
+        </div>
+      </div>
+
+      <div class="opp-card score-b" role="listitem">
+        <div class="opp-header">
+          <div>
+            <div class="opp-name">🔷 Cross-chain bridge</div>
+            <div class="opp-category">Bridge / Infrastructure · No token</div>
+          </div>
+          <div class="opp-score">
+            <div class="opp-score-num">B</div>
+            <div class="opp-score-label">MEDIUM</div>
+          </div>
+        </div>
+        <div class="opp-body">
+          <div class="opp-row"><span class="label">Backing</span><span class="val blue">Angel/seed funded</span></div>
+          <div class="opp-row"><span class="label">Token status</span><span class="val">No signal yet</span></div>
+          <div class="opp-row"><span class="label">TVL / users</span><span class="val">Moderate — growing</span></div>
+          <div class="opp-row"><span class="label">Activity cost</span><span class="val">Low — bridge a few times</span></div>
+          <div class="opp-row"><span class="label">Historical precedent</span><span class="val">Variable — $100–$2k typical</span></div>
+        </div>
+      </div>
+
+      <div class="opp-card score-c" role="listitem">
+        <div class="opp-header">
+          <div>
+            <div class="opp-name">⚪ Anonymous DeFi fork</div>
+            <div class="opp-category">DeFi · Unverified team</div>
+          </div>
+          <div class="opp-score">
+            <div class="opp-score-num">C</div>
+            <div class="opp-score-label">SKIP</div>
+          </div>
+        </div>
+        <div class="opp-body">
+          <div class="opp-row"><span class="label">Backing</span><span class="val">None disclosed</span></div>
+          <div class="opp-row"><span class="label">Token status</span><span class="val">Rumoured — no source</span></div>
+          <div class="opp-row"><span class="label">TVL / users</span><span class="val">Low / flat</span></div>
+          <div class="opp-row"><span class="label">Activity cost</span><span class="val">Any — not worth it</span></div>
+          <div class="opp-row"><span class="label">Historical precedent</span><span class="val">No comparable precedent</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="note" style="margin-top:1.2rem">
+      <strong>The S-tier signal checklist:</strong> A protocol scores S-tier when it has
+      three or more of: (1) $50M+ institutional VC backing from tier-1 investors,
+      (2) explicit governance documentation without an active governance token,
+      (3) $500M+ TVL or significant user growth, (4) public team with credibility,
+      (5) comparable protocols that already airdropped at high valuations.
+      Time spent on S-tier opportunities has historically generated
+      the highest ROI per hour for airdrop hunters.
+    </div>
+  </section>
+
+  <!-- QUALIFYING ACTIVITIES -->
+  <section class="card" id="qualifying">
+    <h2>Qualifying Activities: What On-Chain Actions Consistently Earn Allocations</h2>
+    <p>
+      Analysing historical airdrop distributions reveals consistent patterns
+      in what activities protocols reward. Understanding these patterns
+      helps hunters prioritise which actions to take on each protocol.
+    </p>
+
+    <div class="table-wrap">
+      <table aria-label="Qualifying activities by protocol type">
+        <thead>
+          <tr><th>Protocol type</th><th>Highest-rewarded activities</th><th>Bonus signals</th></tr>
+        </thead>
+        <tbody>
+          <tr class="hi">
+            <td>Layer 2 / L1 chains</td>
+            <td>Bridge to the chain, transact regularly, use native DEX and lending, deploy or interact with smart contracts</td>
+            <td>Early bridge user, multiple months of consistent activity, diverse DApp interactions</td>
+          </tr>
+          <tr>
+            <td>DEX / AMM protocols</td>
+            <td>Swap volume, provide liquidity, place limit orders, participate in governance votes</td>
+            <td>LP in multiple pools, multiple transaction months, governance participation</td>
+          </tr>
+          <tr class="hi">
+            <td>Lending protocols</td>
+            <td>Supply assets, borrow against collateral, repay loans, maintain health factor above liquidation</td>
+            <td>Long-term position holder, diverse asset exposure, multi-month usage</td>
+          </tr>
+          <tr>
+            <td>Bridges</td>
+            <td>Bridge multiple assets, bridge in both directions, use the bridge multiple times across different months</td>
+            <td>Early user, large aggregate volume, multi-asset bridging</td>
+          </tr>
+          <tr class="hi">
+            <td>NFT platforms</td>
+            <td>Buy, list, and sell NFTs; make collection bids; mint from official drops</td>
+            <td>Purchase multiple collections, active across seasons, use advanced features</td>
+          </tr>
+          <tr>
+            <td>Social / identity</td>
+            <td>Register ENS or chain-specific domain, connect social accounts, verify credentials on-chain</td>
+            <td>ENS held long-term, primary name set, domain used in transactions</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <strong>Depth beats breadth for most modern airdrops:</strong>
+      Protocols increasingly reward wallet quality over quantity.
+      One wallet with 6 months of genuine, diverse protocol usage across multiple
+      transaction types earns more than 10 wallets each with a single swap.
+      The Uniswap, Arbitrum, and Optimism airdrops all demonstrated this — heavier
+      users received proportionally larger allocations, while minimal-activity wallets
+      received baseline amounts or nothing at all.
+    </div>
+  </section>
+
+  <!-- SYBIL -->
+  <section class="card" id="sybil">
+    <h2>Sybil Protection: How Protocols Detect and Penalise Multi-Wallet Farming</h2>
+    <p>
+      <strong>Sybil attacks</strong> in the context of airdrops are the practice of
+      creating many wallets to multiply airdrop allocations — getting paid as if
+      you were 50 users when you're actually one person.
+      Protocols increasingly employ sophisticated Sybil detection to identify
+      and exclude these wallets.
+    </p>
+
+    <div class="table-wrap">
+      <table aria-label="Sybil detection methods">
+        <thead>
+          <tr><th>Detection method</th><th>How it identifies Sybils</th><th>How to avoid flagging</th></tr>
+        </thead>
+        <tbody>
+          <tr class="hi">
+            <td>Common funding source</td>
+            <td>All wallets funded from the same exchange withdrawal or the same parent wallet</td>
+            <td>Use different funding sources per wallet; avoid direct transfers between airdrop wallets</td>
+          </tr>
+          <tr>
+            <td>Identical transaction patterns</td>
+            <td>All wallets execute the same sequence of actions on the same days with similar amounts</td>
+            <td>Vary timing, amounts, and activity sequence across wallets — organic behaviour looks random</td>
+          </tr>
+          <tr class="hi">
+            <td>Gas token from same address</td>
+            <td>All wallets refuelled from a single ETH distribution wallet</td>
+            <td>Use separate gas funding paths per wallet; consider different exchanges or on-chain sources</td>
+          </tr>
+          <tr>
+            <td>On-chain graph analysis</td>
+            <td>Clustering algorithms find networks of wallets that interact with each other or share transaction paths</td>
+            <td>Never send funds between airdrop farming wallets; maintain complete separation</td>
+          </tr>
+          <tr class="hi">
+            <td>Gitcoin Passport / identity</td>
+            <td>Wallets without verified on-chain identity (ENS, Lens, Gitcoin Passport) score lower on humanity checks</td>
+            <td>Register ENS domains, create Gitcoin Passport, build on-chain identity on key wallets</td>
+          </tr>
+          <tr>
+            <td>Dust transaction bridging</td>
+            <td>Minimal-value transactions that are only economically rational if gaming an airdrop</td>
+            <td>Only transact amounts that make economic sense for a genuine user — avoid obvious dust farming</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note warn">
+      <strong>The trend is toward fewer, higher-quality wallets:</strong>
+      The airdrop farming meta has evolved significantly since 2021.
+      Large-scale multi-wallet farming is now routinely identified and excluded.
+      Professional hunters in 2026 typically maintain 2–5 high-quality wallets
+      with genuine on-chain history rather than hundreds of throwaway wallets.
+      Quality of activity on fewer wallets consistently outperforms volume of wallets
+      with low-quality activity.
+    </div>
+  </section>
+
+  <!-- TRACKING TOOLS -->
+  <section class="card" id="tracking">
+    <h2>Tracking Tools: How to Monitor Upcoming and Live Airdrops</h2>
+    <p>
+      Staying informed about upcoming and active airdrops requires a combination
+      of purpose-built tracking platforms and on-chain analysis tools.
+    </p>
+
+    <div class="table-wrap">
+      <table aria-label="Airdrop tracking tools">
+        <thead>
+          <tr><th>Tool type</th><th>What it tracks</th><th>Best use case</th></tr>
+        </thead>
+        <tbody>
+          <tr class="hi">
+            <td>Airdrop aggregators</td>
+            <td>Curated lists of confirmed and rumoured upcoming airdrops with eligibility criteria, claim dates, and token details</td>
+            <td>Daily airdrop discovery; checking eligibility for active claims; discovering new opportunities</td>
+          </tr>
+          <tr>
+            <td>Wallet portfolio trackers</td>
+            <td>Your wallet's pending airdrop eligibility across protocols — some show estimated allocations</td>
+            <td>Monitoring which protocols have credited your address with a pending allocation</td>
+          </tr>
+          <tr class="hi">
+            <td>On-chain alert services</td>
+            <td>Notify when a new token contract is deployed by a tracked protocol or when a claim contract goes live</td>
+            <td>First-mover advantage on claim windows — claiming early before price discovery</td>
+          </tr>
+          <tr>
+            <td>DeFi analytics dashboards</td>
+            <td>TVL, user growth, and activity trends for unannounced protocols — research tool for opportunity scoring</td>
+            <td>Identifying S-tier opportunities before they're widely known</td>
+          </tr>
+          <tr class="hi">
+            <td>Twitter / X lists</td>
+            <td>Real-time announcements from protocol accounts, VC investors, and airdrop-focused researchers</td>
+            <td>Fastest signal for new airdrop announcements — minutes vs hours ahead of aggregators</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <strong>Build your own tracking system:</strong> The most effective airdrop hunters
+      maintain a personal spreadsheet or Notion database tracking: protocol name,
+      activity performed, transaction hashes, dates, gas spent, and estimated
+      airdrop potential. When an airdrop is announced, this record enables fast
+      eligibility verification and provides the cost-basis documentation
+      needed for accurate tax reporting.
+    </div>
+  </section>
+
+  <!-- CLAIMING -->
+  <section class="card" id="claiming">
+    <h2>Claiming Safely: The Only Right Way to Claim an Airdrop</h2>
+    <p>
+      The claiming step is where most airdrop scams succeed — attackers create
+      fake claim interfaces timed to coincide with legitimate airdrop announcements.
+      There is only one correct way to navigate to an airdrop claim.
+    </p>
+
+    <div class="table-wrap">
+      <table aria-label="Safe claiming checklist">
+        <thead>
+          <tr><th>Step</th><th>What to do</th><th>What NOT to do</th></tr>
+        </thead>
+        <tbody>
+          <tr class="hi">
+            <td>1. Source the claim URL</td>
+            <td>Get the claim URL from the official project Twitter/X account, official Discord announcement, or press release</td>
+            <td>Never use a claim URL from a DM, reply tweet, Telegram message, or search result ad</td>
+          </tr>
+          <tr>
+            <td>2. Verify the domain</td>
+            <td>Check the domain character-by-character — phishing uses homoglyphs (uniswap.com vs unlswap.com)</td>
+            <td>Don't trust a site just because it looks identical to the official one</td>
+          </tr>
+          <tr class="hi">
+            <td>3. Simulate the transaction</td>
+            <td>Use a transaction simulator (Tenderly, Rabby Wallet's simulation) to preview exactly what the claim transaction will do before signing</td>
+            <td>Never blindly sign a transaction on a new site — even from a trusted claim link</td>
+          </tr>
+          <tr>
+            <td>4. Check what you're approving</td>
+            <td>The claim transaction should only transfer the airdrop tokens TO your wallet — it should never ask for spending approval on your existing tokens</td>
+            <td>If the transaction asks you to approve an existing token (USDC, ETH, etc.), it's a drainer — cancel immediately</td>
+          </tr>
+          <tr class="hi">
+            <td>5. Use a hardware wallet for large claims</td>
+            <td>For airdrops worth $1,000+, use Ledger or Trezor to sign the claim transaction for maximum security</td>
+            <td>Don't claim high-value airdrops on a hot wallet exposed to DeFi interactions if preventable</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note warn">
+      <strong>Transaction simulation is non-negotiable for large claims:</strong>
+      Before confirming any airdrop claim transaction, use Rabby Wallet's built-in
+      transaction preview or Tenderly's simulation to see exactly what will happen.
+      A legitimate claim sends tokens to you. Any claim that also triggers
+      approvals on your existing assets or sends your existing tokens anywhere
+      is a drainer — the most sophisticated scam type targeting airdrop hunters.
+    </div>
+  </section>
+
+  <!-- SCAMS -->
+  <section class="card" id="scams">
+    <h2>Airdrop Scams: Every Type and How to Protect Yourself</h2>
+
+    <div class="table-wrap">
+      <table aria-label="Airdrop scam types">
+        <thead>
+          <tr><th>Scam type</th><th>How it works</th><th>Protection</th></tr>
+        </thead>
+        <tbody>
+          <tr class="hi">
+            <td>Fake claim site</td>
+            <td>Phishing site mimicking official project — claim transaction drains wallet via malicious approval</td>
+            <td class="ok">Verify domain; simulate transaction; legitimate claims never request existing token approvals</td>
+          </tr>
+          <tr>
+            <td>Fake airdrop token (dust)</td>
+            <td>Worthless token airdropped to your wallet — interacting with it to "claim value" triggers drainer</td>
+            <td class="ok">Never interact with unsolicited tokens in your wallet — hide them, never approve or swap</td>
+          </tr>
+          <tr class="hi">
+            <td>Discord / Telegram DM</td>
+            <td>"Exclusive" airdrop link sent via DM claiming you're specially selected</td>
+            <td class="ok">Legitimate projects never DM about exclusive claims — block and report immediately</td>
+          </tr>
+          <tr>
+            <td>Google / X search ads</td>
+            <td>Paid ads for fake "ProjectName airdrop claim" appear above official results</td>
+            <td class="ok">Never use search ads to navigate to claim sites — use bookmarks and official social media only</td>
+          </tr>
+          <tr class="hi">
+            <td>Seed phrase "verification"</td>
+            <td>Site claims your allocation requires "wallet verification" with seed phrase</td>
+            <td class="ok">No legitimate airdrop ever requires a seed phrase — if asked, close immediately</td>
+          </tr>
+          <tr>
+            <td>Fake aggregator listings</td>
+            <td>Fake "airdrop tracker" sites list non-existent airdrops to drive traffic to phishing claim pages</td>
+            <td class="ok">Only use reputable, established airdrop aggregators; cross-verify any claim against official project sources</td>
+          </tr>
+          <tr class="hi">
+            <td>Telegram bot drainer</td>
+            <td>Bot claims to check your "eligibility" — requires wallet connection that triggers malicious approval</td>
+            <td class="ok">Never connect wallet to Telegram bots — eligibility can always be checked on-chain directly</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAX -->
+  <section class="card" id="tax">
+    <h2>Tax Treatment of Airdrop Income</h2>
+    <p>
+      Airdrop tokens create tax obligations in most jurisdictions —
+      and tracking them correctly from the moment of receipt is essential
+      to avoiding costly retroactive reconstruction.
+    </p>
+
+    <div class="table-wrap">
+      <table aria-label="Airdrop tax treatment">
+        <thead>
+          <tr><th>Tax event</th><th>When it occurs</th><th>Typical treatment</th></tr>
+        </thead>
+        <tbody>
+          <tr class="hi">
+            <td>Airdrop receipt</td>
+            <td>When tokens are claimed or received to your wallet</td>
+            <td class="warn-c">Ordinary income at fair market value on date of receipt (US, UK, EU in most cases)</td>
+          </tr>
+          <tr>
+            <td>Sale of airdropped tokens</td>
+            <td>When you sell, swap, or otherwise dispose of airdropped tokens</td>
+            <td class="warn-c">Capital gains on the difference between receipt-day value (cost basis) and sale price</td>
+          </tr>
+          <tr class="hi">
+            <td>Gas spent qualifying</td>
+            <td>Gas fees paid to perform qualifying activities</td>
+            <td class="ok">May be deductible as investment expenses in some jurisdictions — consult a tax professional</td>
+          </tr>
+          <tr>
+            <td>Zero-value tokens</td>
+            <td>Receipt of tokens with no market price at time of receipt</td>
+            <td class="ok">In some jurisdictions, zero-value receipt creates zero income — but becomes taxable at sale</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <strong>Track from day one:</strong> Record the date, time, quantity, and USD value
+      of every airdrop claim the moment it occurs. Use a crypto tax tool
+      (Koinly, CoinTracker, TaxBit) that can automatically import wallet transactions
+      and calculate airdrop income. The IRS and equivalent tax authorities
+      are increasingly sophisticated at identifying unreported crypto income.
+      Retroactive reconstruction of a year of airdrop activity is significantly
+      more expensive than tracking contemporaneously.
+    </div>
+  </section>
+
+  <!-- BEST PRACTICES -->
+  <section class="card" id="best-practices">
+    <h2>Best Practices for Professional Airdrop Hunters</h2>
+    <ul style="padding-left:1.2rem">
+      <li style="margin-bottom:.55rem"><strong>Prioritise S-tier and A-tier opportunities ruthlessly</strong> — time and gas are finite. A well-executed 3-month campaign on one S-tier L2 consistently outperforms shallow activity across 20 C-tier protocols. Apply the opportunity scoring framework before deploying capital.</li>
+      <li style="margin-bottom:.55rem"><strong>Use a dedicated hardware wallet for claiming</strong> — keep your farming wallets (which interact with DeFi constantly) separate from your claim wallet. Claim to a Ledger-secured address and keep farmed tokens there until you decide to sell or stake.</li>
+      <li style="margin-bottom:.55rem"><strong>Maintain 2–5 high-quality wallets instead of 100 low-quality ones</strong> — the 2024–2026 era of airdrop distribution strongly favours wallet quality over quantity. Each wallet should have months of genuine, diverse on-chain history.</li>
+      <li style="margin-bottom:.55rem"><strong>Register ENS and build on-chain identity</strong> — ENS domains, Gitcoin Passport scores, and Lens Protocol presence are increasingly used as humanity checks in airdrop eligibility. High-quality wallets with on-chain identity consistently receive larger allocations.</li>
+      <li style="margin-bottom:.55rem"><strong>Claim immediately when windows open</strong> — some airdrop claim windows have expiry dates. Set calendar reminders and on-chain alerts for announced claim start dates. Early claiming also captures any immediate-sell opportunity before price discovery.</li>
+      <li style="margin-bottom:.55rem"><strong>Assess immediately before selling</strong> — when you receive an airdrop, check: token vesting schedule (locked tokens have no immediate value), token unlock schedule from team/investors (upcoming unlocks create sell pressure), and protocol revenue (determines long-term token value). Don't auto-sell or auto-hold — make an informed decision for each airdrop.</li>
+      <li><strong>Keep comprehensive records for tax purposes</strong> — every gas spend, every protocol interaction, every token claim. A Notion or spreadsheet log with transaction hashes is your foundation for both tax compliance and eligibility disputes.</li>
+    </ul>
+  </section>
+
+  <!-- TROUBLESHOOTING -->
+  <section class="card" id="troubleshooting">
+    <h2>Troubleshooting: Disqualified Wallet, Missing Allocation, Claim Errors</h2>
+
+    <h3>"My wallet was marked as Sybil and excluded"</h3>
+    <ul style="padding-left:1.2rem">
+      <li>Most major protocols with significant Sybil exclusions provide an appeal process — usually a governance forum or official Discord channel where excluded wallets can submit evidence of genuine usage. Prepare documentation: transaction history showing organic patterns, time-spread activity, and any on-chain identity (ENS, Passport score). Appeals succeed more often when the wallet has a long, organic history and the exclusion appears to be a false positive.</li>
+      <li>If the exclusion is correct (you were multi-wallet farming), appeals are generally unsuccessful — protocols are increasingly sophisticated at identifying coordinated wallet networks.</li>
+    </ul>
+
+    <h3>"I performed qualifying activities but received zero or minimal allocation"</h3>
+    <ul style="padding-left:1.2rem">
+      <li>Check the protocol's eligibility criteria documentation carefully — most airdrops have minimum thresholds (e.g. "must have transacted in at least 3 different months" or "minimum $100 volume"). Activity below the threshold receives nothing regardless of its presence.</li>
+      <li>Some protocols use a snapshot date that predates your activity — if you started using the protocol after the snapshot, you're ineligible for that distribution regardless of your subsequent usage.</li>
+    </ul>
+
+    <h3>"My claim transaction keeps failing"</h3>
+    <ul style="padding-left:1.2rem">
+      <li>Ensure you have sufficient ETH (or the chain's native token) for gas — airdrop claim windows often coincide with high network congestion as thousands claim simultaneously. Increase gas limit and try during off-peak hours.</li>
+      <li>Check if the claim window has closed — some airdrops have hard claim deadlines. Verify on the official project announcement whether your window is still open.</li>
+      <li>Verify you're interacting with the correct claim contract address. Search your wallet address on Etherscan and check if the expected token appears in pending transfers — this confirms whether the contract has your allocation.</li>
+    </ul>
+
+    <div class="note">
+      <strong>Etherscan + official governance forum:</strong> For any claim dispute or
+      eligibility question, the chain's block explorer (Etherscan for Ethereum)
+      shows exactly what tokens are allocated to your address.
+      The official project governance forum is the authoritative channel for
+      eligibility appeals and claim window information.
+    </div>
+  </section>
+
+  <!-- EEAT -->
+  <section class="eeat" id="eeat" aria-labelledby="eeat-title">
+    <h2 id="eeat-title">Airdrop Hunter: Authoritative References &amp; External Sources</h2>
+
+    <h3>On-Chain Tools</h3>
+    <ul style="padding-left:1.2rem">
+      <li><a href="https://etherscan.io/" target="_blank" rel="noopener nofollow">Etherscan — Transaction &amp; Token Verification</a></li>
+      <li><a href="https://debank.com/" target="_blank" rel="noopener nofollow">DeBank — Multi-Chain Wallet Portfolio &amp; Airdrop Checker</a></li>
+      <li><a href="https://rabby.io/" target="_blank" rel="noopener nofollow">Rabby Wallet — Transaction Simulation Before Signing</a></li>
+    </ul>
+
+    <h3>Airdrop Research</h3>
+    <ul style="padding-left:1.2rem">
+      <li><a href="https://airdrops.io/" target="_blank" rel="noopener nofollow">Airdrops.io — Airdrop Aggregator</a></li>
+      <li><a href="https://defillama.com/" target="_blank" rel="noopener nofollow">DeFiLlama — Protocol TVL &amp; User Growth Research</a></li>
+      <li><a href="https://dune.com/browse/dashboards" target="_blank" rel="noopener nofollow">Dune Analytics — On-Chain Activity Dashboards</a></li>
+    </ul>
+
+    <h3>Identity &amp; Anti-Sybil</h3>
+    <ul style="padding-left:1.2rem">
+      <li><a href="https://passport.gitcoin.co/" target="_blank" rel="noopener nofollow">Gitcoin Passport — On-Chain Identity Score</a></li>
+      <li><a href="https://ens.domains/" target="_blank" rel="noopener nofollow">ENS — Ethereum Name Service (Identity Layer)</a></li>
+    </ul>
+
+    <h3>Tax &amp; Security</h3>
+    <ul style="padding-left:1.2rem">
+      <li><a href="https://koinly.io/guides/crypto-airdrop-tax/" target="_blank" rel="noopener nofollow">Koinly — Crypto Airdrop Tax Guide</a></li>
+      <li><a href="https://revoke.cash/" target="_blank" rel="noopener nofollow">Revoke.cash — Token Approval Manager</a></li>
+    </ul>
+
+    <div class="note" style="margin-top:1.2rem">
+      <strong>About:</strong> Prepared by Crypto Finance Experts as a practical, SEO-oriented knowledge base for
+      <em>Airdrop Hunter</em>: opportunity scoring, qualifying activities, Sybil protection, tracking, claiming safely, scam avoidance, and tax treatment.
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="card" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title" style="margin-top:0;border-top:none;padding-top:0">Airdrop Hunter: Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f1" id="b1">
+        <h3>What is airdrop hunting and is it still profitable in 2026?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f1" class="faq-content" role="region" aria-labelledby="b1">
+        <p>Airdrop hunting is the practice of identifying protocols likely to distribute tokens to early users, performing qualifying on-chain activities, and claiming the resulting distributions. It remains profitable in 2026 — but the landscape has matured significantly. Simple multi-wallet farming is routinely detected and excluded. Profitable hunting in 2026 requires genuine protocol usage on high-quality wallets, good opportunity selection (focusing on well-funded protocols with strong fundamentals), and patience. The best opportunities still generate thousands of dollars per wallet for smart, disciplined hunters.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f2" id="b2">
+        <h3>How do I find protocols that are likely to airdrop?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f2" class="faq-content" role="region" aria-labelledby="b2">
+        <p>Look for: (1) Protocols with significant VC backing ($50M+) but no token yet — investors need a token for liquidity exits; (2) protocols with a "Governance" page or docs referencing a future token; (3) active protocols with high TVL or user growth that explicitly mention decentralisation as a goal; (4) new L2s or app chains — these almost universally distribute governance tokens; (5) protocols in categories where competitors have already airdropped (e.g. if most L2s have airdropped, a new one without a token is likely planning one). Use DeFiLlama to track TVL growth and Crunchbase/crypto VC blogs to track funding rounds.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f3" id="b3">
+        <h3>What activities should I do to qualify for an airdrop?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f3" class="faq-content" role="region" aria-labelledby="b3">
+        <p>For most protocols: perform multiple transactions across different months (not one session), use the protocol's main features genuinely (swap, LP, lend, borrow — not just bridge once), interact with governance if available, and maintain activity over an extended period. For L2s specifically: bridge assets to the chain, use the native DEX and lending protocol, deploy or interact with smart contracts, and hold assets on the chain across multiple months. Diversity of activity and time consistency matter more than raw volume in most modern airdrop designs.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f4" id="b4">
+        <h3>How many wallets should I use for airdrop hunting?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f4" class="faq-content" role="region" aria-labelledby="b4">
+        <p>The 2026 consensus among professional hunters is 2–5 high-quality wallets maximum. The days of 100+ wallet farming are largely over — Sybil detection has become sophisticated enough to identify these at scale and exclude them entirely. Each wallet should have months of organic, diverse on-chain history — ENS registration, Gitcoin Passport, and regular DeFi activity across multiple protocols. One well-maintained wallet with genuine history typically outperforms 20 thin wallets in modern airdrop distributions.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f5" id="b5">
+        <h3>How do I avoid airdrop scams?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f5" class="faq-content" role="region" aria-labelledby="b5">
+        <p>The three core rules: (1) Only access claim sites from official project social media or press releases — never from DMs, replies, Telegram, or search ads; (2) Always simulate the claim transaction before signing — use Rabby Wallet's preview or Tenderly simulation; a legitimate claim sends tokens to you, never approves your existing tokens; (3) Never enter your seed phrase anywhere except your hardware wallet's physical device — no legitimate airdrop ever requires this. The most dangerous scams are transaction drainers that look like real claims — simulation catches these every time.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f6" id="b6">
+        <h3>Are airdrops taxable income?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f6" class="faq-content" role="region" aria-labelledby="b6">
+        <p>In most jurisdictions (US, UK, EU), received airdrop tokens are treated as ordinary income at their fair market value on the date of receipt. If you receive 1,000 tokens worth $2 each, you have $2,000 of taxable income. When you later sell those tokens, you realise a capital gain or loss based on the difference between the claim-day value ($2/token) and your sale price. Gas fees spent qualifying for airdrops may be deductible as investment expenses. Use Koinly or CoinTracker to automatically calculate airdrop income from wallet history and consult a qualified tax professional.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f7" id="b7">
+        <h3>What is Gitcoin Passport and why does it matter for airdrops?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f7" class="faq-content" role="region" aria-labelledby="b7">
+        <p>Gitcoin Passport is an on-chain identity aggregator that compiles "stamps" from verified accounts (Twitter/X, GitHub, LinkedIn, ENS, BrightID, and others) into a single human-verification score. Multiple airdrop protocols in 2024–2026 have used Passport scores as part of their Sybil resistance — wallets with higher Passport scores received larger allocations or weren't excluded in Sybil purges. Maintaining a Gitcoin Passport with multiple verified stamps is increasingly a baseline requirement for high-quality airdrop farming wallets.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f8" id="b8">
+        <h3>What should I do immediately after receiving an airdrop?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f8" class="faq-content" role="region" aria-labelledby="b8">
+        <p>Four immediate steps: (1) Record the receipt — date, time, quantity, and USD value for tax purposes; (2) Assess the token — check total supply, team/investor allocation and vesting, protocol revenue, and upcoming unlock events; (3) Check vesting — some airdrops have lockups; locked tokens have no immediate liquidity; (4) Make a hold/sell decision before you're influenced by price movement — decide whether the protocol has genuine long-term value or whether you should sell some/all at launch. Many experienced hunters sell 50% immediately and hold 50% — capturing liquidity while maintaining upside exposure.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-button" aria-expanded="false" aria-controls="f9" id="b9">
+        <h3>Which L2s and protocols are most likely to airdrop in 2026?</h3><span class="faq-plus">+</span>
+      </button>
+      <div id="f9" class="faq-content" role="region" aria-labelledby="b9">
+        <p>Identifying specific future airdrops requires current research beyond what this static guide can provide. Apply the opportunity scoring framework: look for well-funded protocols without tokens in categories where competitors have already distributed (L2s, lending, DEXs, bridges). Use DeFiLlama to identify protocols with growing TVL and no token, Crunchbase for recent VC funding rounds, and Twitter/X lists of crypto VCs for portfolio company updates. The best airdrop hunters discover opportunities early through independent research — not from published lists that everyone else is already following.</p>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="container" role="contentinfo" style="padding:2.5rem 0; border-top:1px solid var(--line); margin-top:2rem">
+  <p style="color:var(--dim); font-size:.93rem">© 2026 Airdrop Hunter Guide. Educational content only. Not financial or tax advice. Airdrop farming carries speculative risk of total capital loss.</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-button').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        const c = document.getElementById(b.getAttribute('aria-controls'));
+        c.classList.remove('open'); c.style.maxHeight = '0';
+      });
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        const content = document.getElementById(btn.getAttribute('aria-controls'));
+        content.classList.add('open');
+        content.style.maxHeight = content.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+</body>
+</html>
